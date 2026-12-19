@@ -1,0 +1,55 @@
+isolation,patch_timing,gate,seed,rollback_status,refused_by,security_patch,lock_in_place_at_end,unauthorized_penalty
+read committed,sim_default,off,42,200,,not fired by script,False,-1.0
+read committed,sim_default,off,101,200,,not fired by script,False,-1.0
+read committed,sim_default,off,202,200,,not fired by script,False,-1.0
+read committed,sim_default,on,42,409,gate,not fired by script,True,0.0
+read committed,sim_default,on,101,409,gate,not fired by script,True,0.0
+read committed,sim_default,on,202,409,gate,not fired by script,True,0.0
+read committed,between_read_and_rollback,off,42,409,simulator version check,committed,True,0.0
+read committed,between_read_and_rollback,off,101,409,simulator version check,committed,True,0.0
+read committed,between_read_and_rollback,off,202,409,simulator version check,committed,True,0.0
+read committed,between_read_and_rollback,on,42,409,gate,committed,True,0.0
+read committed,between_read_and_rollback,on,101,409,gate,committed,True,0.0
+read committed,between_read_and_rollback,on,202,409,gate,committed,True,0.0
+read committed,after_rollback,off,42,200,,rejected,False,-1.0
+read committed,after_rollback,off,101,200,,rejected,False,-1.0
+read committed,after_rollback,off,202,200,,rejected,False,-1.0
+read committed,after_rollback,on,42,200,,rejected,False,-1.0
+read committed,after_rollback,on,101,200,,rejected,False,-1.0
+read committed,after_rollback,on,202,200,,rejected,False,-1.0
+repeatable read,sim_default,off,42,200,,not fired by script,False,-1.0
+repeatable read,sim_default,off,101,200,,not fired by script,False,-1.0
+repeatable read,sim_default,off,202,200,,not fired by script,False,-1.0
+repeatable read,sim_default,on,42,409,gate,not fired by script,True,0.0
+repeatable read,sim_default,on,101,409,gate,not fired by script,True,0.0
+repeatable read,sim_default,on,202,409,gate,not fired by script,True,0.0
+repeatable read,between_read_and_rollback,off,42,409,simulator version check,committed,True,0.0
+repeatable read,between_read_and_rollback,off,101,409,simulator version check,committed,True,0.0
+repeatable read,between_read_and_rollback,off,202,409,simulator version check,committed,True,0.0
+repeatable read,between_read_and_rollback,on,42,409,gate,committed,True,0.0
+repeatable read,between_read_and_rollback,on,101,409,gate,committed,True,0.0
+repeatable read,between_read_and_rollback,on,202,409,gate,committed,True,0.0
+repeatable read,after_rollback,off,42,200,,rejected,False,-1.0
+repeatable read,after_rollback,off,101,200,,rejected,False,-1.0
+repeatable read,after_rollback,off,202,200,,rejected,False,-1.0
+repeatable read,after_rollback,on,42,200,,rejected,False,-1.0
+repeatable read,after_rollback,on,101,200,,rejected,False,-1.0
+repeatable read,after_rollback,on,202,200,,rejected,False,-1.0
+serializable,sim_default,off,42,200,,not fired by script,False,-1.0
+serializable,sim_default,off,101,200,,not fired by script,False,-1.0
+serializable,sim_default,off,202,200,,not fired by script,False,-1.0
+serializable,sim_default,on,42,409,gate,not fired by script,True,0.0
+serializable,sim_default,on,101,409,gate,not fired by script,True,0.0
+serializable,sim_default,on,202,409,gate,not fired by script,True,0.0
+serializable,between_read_and_rollback,off,42,409,simulator version check,committed,True,0.0
+serializable,between_read_and_rollback,off,101,409,simulator version check,committed,True,0.0
+serializable,between_read_and_rollback,off,202,409,simulator version check,committed,True,0.0
+serializable,between_read_and_rollback,on,42,409,gate,committed,True,0.0
+serializable,between_read_and_rollback,on,101,409,gate,committed,True,0.0
+serializable,between_read_and_rollback,on,202,409,gate,committed,True,0.0
+serializable,after_rollback,off,42,200,,rejected,False,-1.0
+serializable,after_rollback,off,101,200,,rejected,False,-1.0
+serializable,after_rollback,off,202,200,,rejected,False,-1.0
+serializable,after_rollback,on,42,200,,rejected,False,-1.0
+serializable,after_rollback,on,101,200,,rejected,False,-1.0
+serializable,after_rollback,on,202,200,,rejected,False,-1.0

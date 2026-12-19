@@ -1,0 +1,12 @@
+# secrets
+*.env
+.env*
+!*.env.example
+.anthropic_env
+# upstream checkout and local output (may contain benchmark task text)
+enterprisesim/
+output/
+# misc
+.venv/
+__pycache__/
+.DS_Store
